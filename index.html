@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Abdul Haseeb - Professional Web Developer Portfolio">
+    <title>Abdul Haseeb | Web Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">Abdul<span>Haseeb</span></a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                <span class="sun-icon">☀️</span>
+                <span class="moon-icon">🌙</span>
+            </button>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <p class="hero-greeting">Hello, I'm</p>
+            <h1 class="hero-name">Abdul Haseeb</h1>
+            <p class="hero-title">Professional Web Developer</p>
+            <p class="hero-tagline">Crafting modern web experiences with clean code and creative solutions</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-placeholder">AH</div>
+                </div>
+                <div class="about-text">
+                    <h3>Who I Am</h3>
+                    <p>I'm Abdul Haseeb, a professional web developer with a strong grip on front-end technologies including HTML, CSS, and JavaScript. I also have experience building backend endpoints, working with databases, and creating complete web solutions.</p>
+                    <p>As a High School / College student, I have practical experience beyond beginner level and have worked with modern development tools and technologies. I'm passionate about creating efficient, scalable, and user-friendly web applications.</p>
+                    <div class="about-info">
+                        <div class="info-item"><span>Name:</span> Abdul Haseeb</div>
+                        <div class="info-item"><span>Education:</span> High School / College</div>
+                        <div class="info-item"><span>Focus:</span> Full Stack Development</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section">
+        <div class="container">
+            <h2 class="section-title">My Skills</h2>
+            <div class="skills-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="frontend">Frontend</button>
+                <button class="filter-btn" data-filter="backend">Backend</button>
+                <button class="filter-btn" data-filter="tools">Tools</button>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card" data-category="frontend"><div class="skill-icon">🌐</div><h4>HTML5</h4><div class="skill-bar"><div class="skill-progress" data-progress="95"></div></div></div>
+                <div class="skill-card" data-category="frontend"><div class="skill-icon">🎨</div><h4>CSS3</h4><div class="skill-bar"><div class="skill-progress" data-progress="90"></div></div></div>
+                <div class="skill-card" data-category="frontend"><div class="skill-icon">⚡</div><h4>JavaScript</h4><div class="skill-bar"><div class="skill-progress" data-progress="85"></div></div></div>
+                <div class="skill-card" data-category="backend"><div class="skill-icon">🟢</div><h4>Node.js</h4><div class="skill-bar"><div class="skill-progress" data-progress="80"></div></div></div>
+                <div class="skill-card" data-category="backend"><div class="skill-icon">🚀</div><h4>Express.js</h4><div class="skill-bar"><div class="skill-progress" data-progress="80"></div></div></div>
+                <div class="skill-card" data-category="backend"><div class="skill-icon">🗄️</div><h4>MySQL</h4><div class="skill-bar"><div class="skill-progress" data-progress="75"></div></div></div>
+                <div class="skill-card" data-category="tools"><div class="skill-icon">📮</div><h4>Postman</h4><div class="skill-bar"><div class="skill-progress" data-progress="85"></div></div></div>
+                <div class="skill-card" data-category="tools"><div class="skill-icon">💻</div><h4>VS Code</h4><div class="skill-bar"><div class="skill-progress" data-progress="95"></div></div></div>
+                <div class="skill-card" data-category="backend"><div class="skill-icon">🔐</div><h4>Auth & APIs</h4><div class="skill-bar"><div class="skill-progress" data-progress="80"></div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+            <div class="projects-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+                <button class="filter-btn" data-filter="frontend">Frontend</button>
+            </div>
+            <div class="projects-grid">
+                <article class="project-card" data-category="fullstack">
+                    <div class="project-image"><div class="project-placeholder">📚</div></div>
+                    <div class="project-content">
+                        <h3>School Management System</h3>
+                        <p>Interactive and functional web application with authentication and authorization. Features separate roles for Students, Teachers, and Admin with a database-driven system.</p>
+                        <div class="project-tech"><span>Node.js</span><span>Express</span><span>MySQL</span><span>JavaScript</span></div>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-small">Live Demo</a>
+                            <a href="#" class="btn btn-small btn-outline">GitHub</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="project-card" data-category="frontend">
+                    <div class="project-image"><div class="project-placeholder">🧠</div></div>
+                    <div class="project-content">
+                        <h3>Quiz Website (Kids IQ & Fun)</h3>
+                        <p>Interactive quiz application designed for kids' IQ testing and fun learning. Features attractive UI, engaging user experience, and JavaScript-based logic with score handling.</p>
+                        <div class="project-tech"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-small">Live Demo</a>
+                            <a href="#" class="btn btn-small btn-outline">GitHub</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience section">
+        <div class="container">
+            <h2 class="section-title">Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Full Stack Web Development</h3>
+                        <span class="timeline-date">Ongoing</span>
+                        <p>Building complete web solutions integrating frontend and backend technologies. Developing RESTful APIs, implementing authentication systems, and creating database-driven applications.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Frontend Development</h3>
+                        <span class="timeline-date">Continuous Learning</span>
+                        <p>Creating responsive, accessible, and visually appealing user interfaces using HTML5, CSS3, and JavaScript. Focus on modern design practices and user experience.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Backend Development</h3>
+                        <span class="timeline-date">Project-Based</span>
+                        <p>Building server-side applications with Node.js and Express.js. Working with MySQL databases, creating secure endpoints, and implementing authentication & authorization.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Work Together</h3>
+                    <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions.</p>
+                    <div class="contact-details">
+                        <div class="contact-item"><span>📧</span> contact@abdulhaseeb.dev</div>
+                        <div class="contact-item"><span>📍</span> Available Worldwide</div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" required aria-required="true">
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" required aria-required="true">
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message" rows="5" required aria-required="true"></textarea>
+                        <span class="error-message"></span>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                    <div class="form-success" id="form-success">Message sent successfully! ✨</div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">Abdul<span>Haseeb</span></div>
+                <div class="social-links">
+                    <a href="#" aria-label="GitHub">📦</a>
+                    <a href="#" aria-label="LinkedIn">💼</a>
+                    <a href="#" aria-label="Twitter">🐦</a>
+                </div>
+                <p class="copyright">© 2026 Abdul Haseeb. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
